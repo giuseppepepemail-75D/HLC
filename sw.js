@@ -1,8 +1,8 @@
 /* HLC — service worker: rende l'app installabile e utilizzabile anche senza rete.
    Prima prova la rete (così gli aggiornamenti arrivano subito), se manca usa la copia salvata. */
-const CACHE = 'hlc-v1';
-const FILES = ['./','index.html','config.json','manifest.webmanifest','assets/app.mjs?v=20261211a','assets/engine.mjs','assets/ui.mjs',
-  'assets/style.css?v=20261211a','assets/icon.svg?v=20261211a','assets/icon.svg','assets/icon-192.png?v=20261211a','assets/icon-512.png?v=20261211a','assets/icon-maskable.png?v=20261211a'];
+const CACHE = 'hlc-v2';
+const FILES = ['./','index.html','config.json','manifest.webmanifest','app.mjs?v=20261211a','engine.mjs','ui.mjs',
+  'style.css?v=20261211a','icon.svg?v=20261211a','icon.svg','icon-192.png?v=20261211a','icon-512.png?v=20261211a','icon-maskable.png?v=20261211a'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n !== CACHE).map(n => caches.delete(n)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
