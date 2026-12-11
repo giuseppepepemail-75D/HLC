@@ -1,0 +1,650 @@
+{
+ "version": 3,
+ "publishedAt": "2026-12-02T10:45:58+00:00",
+ "config": {
+  "schemaVersion": 3,
+  "criteria": [
+   {
+    "id": "district",
+    "label": "Distretto",
+    "options": [
+     {
+      "id": "knee",
+      "label": "Ginocchio"
+     },
+     {
+      "id": "hip",
+      "label": "Anca"
+     },
+     {
+      "id": "shoulder",
+      "label": "Spalla"
+     },
+     {
+      "id": "wrist",
+      "label": "Polso"
+     },
+     {
+      "id": "ankle",
+      "label": "Caviglia"
+     },
+     {
+      "id": "spine",
+      "label": "Colonna"
+     },
+     {
+      "id": "elbow",
+      "label": "Gomito"
+     },
+     {
+      "id": "hand",
+      "label": "Mano"
+     }
+    ]
+   },
+   {
+    "id": "oa",
+    "label": "Severità OA",
+    "options": [
+     {
+      "id": "mild",
+      "label": "Lieve"
+     },
+     {
+      "id": "moderate",
+      "label": "Moderata"
+     },
+     {
+      "id": "severe",
+      "label": "Severa"
+     }
+    ]
+   },
+   {
+    "id": "effusion",
+    "label": "Effusione",
+    "options": [
+     {
+      "id": "mild",
+      "label": "Lieve"
+     },
+     {
+      "id": "moderate",
+      "label": "Moderata"
+     },
+     {
+      "id": "severe",
+      "label": "Severa"
+     }
+    ]
+   },
+   {
+    "id": "age",
+    "label": "Età",
+    "options": [
+     {
+      "id": "young",
+      "label": "Giovane"
+     },
+     {
+      "id": "adult",
+      "label": "Adulto"
+     },
+     {
+      "id": "old",
+      "label": "Anziano"
+     }
+    ]
+   },
+   {
+    "id": "weight",
+    "label": "Peso",
+    "options": [
+     {
+      "id": "under",
+      "label": "Sottopeso"
+     },
+     {
+      "id": "normal",
+      "label": "Normopeso"
+     },
+     {
+      "id": "over",
+      "label": "Sovrappeso"
+     }
+    ]
+   },
+   {
+    "id": "demand",
+    "label": "Richiesta funzionale",
+    "options": [
+     {
+      "id": "low",
+      "label": "Bassa"
+     },
+     {
+      "id": "medium",
+      "label": "Media"
+     },
+     {
+      "id": "high",
+      "label": "Alta"
+     }
+    ]
+   }
+  ],
+  "statusLabels": {
+   "recommended": "Raccomandato",
+   "usable": "Può essere usato",
+   "not_recommended": "Non raccomandato",
+   "combination": "In associazione",
+   "second_line": "Seconda linea"
+  },
+  "products": [
+   {
+    "id": "p_1",
+    "name": "FLUICONDRIAL (VISCOS) M40",
+    "active": true,
+    "rules": {
+     "district": {
+      "knee": "recommended",
+      "hip": "recommended",
+      "shoulder": "recommended",
+      "wrist": "recommended",
+      "ankle": "recommended",
+      "spine": "not_recommended",
+      "elbow": "recommended",
+      "hand": "not_recommended"
+     },
+     "oa": {
+      "mild": "recommended",
+      "moderate": "usable",
+      "severe": "not_recommended"
+     },
+     "effusion": {
+      "mild": "recommended",
+      "moderate": "usable",
+      "severe": "not_recommended"
+     },
+     "age": {
+      "young": "recommended",
+      "adult": "recommended",
+      "old": "recommended"
+     },
+     "weight": {
+      "under": "recommended",
+      "normal": "recommended",
+      "over": "not_recommended"
+     },
+     "demand": {
+      "low": "recommended",
+      "medium": "usable",
+      "high": "not_recommended"
+     }
+    }
+   },
+   {
+    "id": "p_2",
+    "name": "FLUICONDRIAL (VISCOS) H40",
+    "active": true,
+    "rules": {
+     "district": {
+      "knee": "recommended",
+      "hip": "recommended",
+      "shoulder": "recommended",
+      "wrist": "recommended",
+      "ankle": "recommended",
+      "spine": "not_recommended",
+      "elbow": "recommended",
+      "hand": "not_recommended"
+     },
+     "oa": {
+      "mild": "recommended",
+      "moderate": "recommended",
+      "severe": "not_recommended"
+     },
+     "effusion": {
+      "mild": "recommended",
+      "moderate": "usable",
+      "severe": "not_recommended"
+     },
+     "age": {
+      "young": "recommended",
+      "adult": "recommended",
+      "old": "recommended"
+     },
+     "weight": {
+      "under": "recommended",
+      "normal": "recommended",
+      "over": "recommended"
+     },
+     "demand": {
+      "low": "recommended",
+      "medium": "recommended",
+      "high": "not_recommended"
+     }
+    }
+   },
+   {
+    "id": "p_3",
+    "name": "FLUICONDRIAL (VISCOS) H80",
+    "active": true,
+    "rules": {
+     "district": {
+      "knee": "recommended",
+      "hip": "recommended",
+      "shoulder": "not_recommended",
+      "wrist": "not_recommended",
+      "ankle": "not_recommended",
+      "spine": "not_recommended",
+      "elbow": "not_recommended",
+      "hand": "not_recommended"
+     },
+     "oa": {
+      "mild": "recommended",
+      "moderate": "recommended",
+      "severe": "not_recommended"
+     },
+     "effusion": {
+      "mild": "recommended",
+      "moderate": "usable",
+      "severe": "not_recommended"
+     },
+     "age": {
+      "young": "recommended",
+      "adult": "recommended",
+      "old": "recommended"
+     },
+     "weight": {
+      "under": "recommended",
+      "normal": "recommended",
+      "over": "recommended"
+     },
+     "demand": {
+      "low": "recommended",
+      "medium": "recommended",
+      "high": "usable"
+     }
+    }
+   },
+   {
+    "id": "p_4",
+    "name": "PEPTYS 22",
+    "active": true,
+    "rules": {
+     "district": {
+      "knee": "recommended",
+      "hip": "recommended",
+      "shoulder": "recommended",
+      "wrist": "recommended",
+      "ankle": "recommended",
+      "spine": "recommended",
+      "elbow": "recommended",
+      "hand": "not_recommended"
+     },
+     "oa": {
+      "mild": "recommended",
+      "moderate": "combination",
+      "severe": "not_recommended"
+     },
+     "effusion": {
+      "mild": "recommended",
+      "moderate": "recommended",
+      "severe": "recommended"
+     },
+     "age": {
+      "young": "recommended",
+      "adult": "recommended",
+      "old": "usable"
+     },
+     "weight": {
+      "under": "recommended",
+      "normal": "recommended",
+      "over": "combination"
+     },
+     "demand": {
+      "low": "recommended",
+      "medium": "combination",
+      "high": "combination"
+     }
+    }
+   },
+   {
+    "id": "p_5",
+    "name": "PEPTYS 51",
+    "active": true,
+    "rules": {
+     "district": {
+      "knee": "not_recommended",
+      "hip": "not_recommended",
+      "shoulder": "not_recommended",
+      "wrist": "not_recommended",
+      "ankle": "not_recommended",
+      "spine": "recommended",
+      "elbow": "not_recommended",
+      "hand": "recommended"
+     },
+     "oa": {
+      "mild": "recommended",
+      "moderate": "recommended",
+      "severe": "combination"
+     },
+     "effusion": {
+      "mild": "recommended",
+      "moderate": "recommended",
+      "severe": "recommended"
+     },
+     "age": {
+      "young": "recommended",
+      "adult": "recommended",
+      "old": "usable"
+     },
+     "weight": {
+      "under": "recommended",
+      "normal": "recommended",
+      "over": "combination"
+     },
+     "demand": {
+      "low": "recommended",
+      "medium": "combination",
+      "high": "combination"
+     }
+    }
+   },
+   {
+    "id": "p_6",
+    "name": "PEPTYS 52",
+    "active": true,
+    "rules": {
+     "district": {
+      "knee": "recommended",
+      "hip": "recommended",
+      "shoulder": "recommended",
+      "wrist": "recommended",
+      "ankle": "recommended",
+      "spine": "recommended",
+      "elbow": "recommended",
+      "hand": "not_recommended"
+     },
+     "oa": {
+      "mild": "recommended",
+      "moderate": "combination",
+      "severe": "not_recommended"
+     },
+     "effusion": {
+      "mild": "recommended",
+      "moderate": "recommended",
+      "severe": "recommended"
+     },
+     "age": {
+      "young": "recommended",
+      "adult": "recommended",
+      "old": "usable"
+     },
+     "weight": {
+      "under": "recommended",
+      "normal": "recommended",
+      "over": "combination"
+     },
+     "demand": {
+      "low": "usable",
+      "medium": "recommended",
+      "high": "recommended"
+     }
+    }
+   },
+   {
+    "id": "p_7",
+    "name": "CHONDROPLUS",
+    "active": true,
+    "rules": {
+     "district": {
+      "knee": "recommended",
+      "hip": "recommended",
+      "shoulder": "recommended",
+      "wrist": "recommended",
+      "ankle": "recommended",
+      "spine": "not_recommended",
+      "elbow": "recommended",
+      "hand": "not_recommended"
+     },
+     "oa": {
+      "mild": "recommended",
+      "moderate": "recommended",
+      "severe": "not_recommended"
+     },
+     "effusion": {
+      "mild": "recommended",
+      "moderate": "recommended",
+      "severe": "recommended"
+     },
+     "age": {
+      "young": "recommended",
+      "adult": "recommended",
+      "old": "usable"
+     },
+     "weight": {
+      "under": "recommended",
+      "normal": "recommended",
+      "over": "recommended"
+     },
+     "demand": {
+      "low": "usable",
+      "medium": "recommended",
+      "high": "recommended"
+     }
+    }
+   },
+   {
+    "id": "p_8",
+    "name": "HYAL4",
+    "active": true,
+    "rules": {
+     "district": {
+      "knee": "recommended",
+      "hip": "recommended",
+      "shoulder": "not_recommended",
+      "wrist": "not_recommended",
+      "ankle": "not_recommended",
+      "spine": "not_recommended",
+      "elbow": "not_recommended",
+      "hand": "not_recommended"
+     },
+     "oa": {
+      "mild": "recommended",
+      "moderate": "recommended",
+      "severe": "usable"
+     },
+     "effusion": {
+      "mild": "recommended",
+      "moderate": "recommended",
+      "severe": "combination"
+     },
+     "age": {
+      "young": "recommended",
+      "adult": "recommended",
+      "old": "recommended"
+     },
+     "weight": {
+      "under": "recommended",
+      "normal": "recommended",
+      "over": "recommended"
+     },
+     "demand": {
+      "low": "usable",
+      "medium": "recommended",
+      "high": "recommended"
+     }
+    }
+   },
+   {
+    "id": "p_9",
+    "name": "ARTHROSAMID",
+    "active": true,
+    "rules": {
+     "district": {
+      "knee": "recommended",
+      "hip": "not_recommended",
+      "shoulder": "not_recommended",
+      "wrist": "not_recommended",
+      "ankle": "not_recommended",
+      "spine": "not_recommended",
+      "elbow": "not_recommended",
+      "hand": "not_recommended"
+     },
+     "oa": {
+      "mild": "usable",
+      "moderate": "recommended",
+      "severe": "recommended"
+     },
+     "effusion": {
+      "mild": "usable",
+      "moderate": "recommended",
+      "severe": "recommended"
+     },
+     "age": {
+      "young": "recommended",
+      "adult": "recommended",
+      "old": "usable"
+     },
+     "weight": {
+      "under": "recommended",
+      "normal": "recommended",
+      "over": "recommended"
+     },
+     "demand": {
+      "low": "usable",
+      "medium": "recommended",
+      "high": "recommended"
+     }
+    }
+   },
+   {
+    "id": "p_10",
+    "name": "TIREG PLUS",
+    "active": true,
+    "rules": {
+     "district": {
+      "knee": "recommended",
+      "hip": "recommended",
+      "shoulder": "recommended",
+      "wrist": "recommended",
+      "ankle": "recommended",
+      "spine": "recommended",
+      "elbow": "recommended",
+      "hand": "recommended"
+     },
+     "oa": {
+      "mild": "recommended",
+      "moderate": "recommended",
+      "severe": "not_recommended"
+     },
+     "effusion": {
+      "mild": "recommended",
+      "moderate": "recommended",
+      "severe": "recommended"
+     },
+     "age": {
+      "young": "recommended",
+      "adult": "recommended",
+      "old": "not_recommended"
+     },
+     "weight": {
+      "under": "recommended",
+      "normal": "recommended",
+      "over": "usable"
+     },
+     "demand": {
+      "low": "usable",
+      "medium": "recommended",
+      "high": "recommended"
+     }
+    }
+   },
+   {
+    "id": "p_11",
+    "name": "LIPOEVOLUTION",
+    "active": true,
+    "rules": {
+     "district": {
+      "knee": "recommended",
+      "hip": "recommended",
+      "shoulder": "recommended",
+      "wrist": "recommended",
+      "ankle": "recommended",
+      "spine": "not_recommended",
+      "elbow": "recommended",
+      "hand": "usable"
+     },
+     "oa": {
+      "mild": "usable",
+      "moderate": "recommended",
+      "severe": "not_recommended"
+     },
+     "effusion": {
+      "mild": "usable",
+      "moderate": "usable",
+      "severe": "usable"
+     },
+     "age": {
+      "young": "recommended",
+      "adult": "recommended",
+      "old": "not_recommended"
+     },
+     "weight": {
+      "under": "recommended",
+      "normal": "recommended",
+      "over": "recommended"
+     },
+     "demand": {
+      "low": "usable",
+      "medium": "recommended",
+      "high": "recommended"
+     }
+    }
+   },
+   {
+    "id": "p_12",
+    "name": "QUICK MARROW",
+    "active": true,
+    "rules": {
+     "district": {
+      "knee": "recommended",
+      "hip": "recommended",
+      "shoulder": "recommended",
+      "wrist": "recommended",
+      "ankle": "recommended",
+      "spine": "not_recommended",
+      "elbow": "recommended",
+      "hand": "usable"
+     },
+     "oa": {
+      "mild": "usable",
+      "moderate": "recommended",
+      "severe": "not_recommended"
+     },
+     "effusion": {
+      "mild": "usable",
+      "moderate": "usable",
+      "severe": "usable"
+     },
+     "age": {
+      "young": "recommended",
+      "adult": "recommended",
+      "old": "not_recommended"
+     },
+     "weight": {
+      "under": "recommended",
+      "normal": "recommended",
+      "over": "recommended"
+     },
+     "demand": {
+      "low": "usable",
+      "medium": "recommended",
+      "high": "recommended"
+     }
+    }
+   }
+  ]
+ }
+}
